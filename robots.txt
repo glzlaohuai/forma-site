@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://glzlaohuai.github.io/forma-site/sitemap.xml
